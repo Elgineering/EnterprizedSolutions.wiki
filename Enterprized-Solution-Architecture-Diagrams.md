@@ -1,0 +1,1 @@
+Location for Enterprized Solution architecture documents.
