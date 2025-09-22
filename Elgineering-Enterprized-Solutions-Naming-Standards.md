@@ -217,8 +217,8 @@ locals {
   region_code = "use1"
 }
 ```
-
-resource "aws_route53_record" "spa" {
+SPA:
+```resource "aws_route53_record" "spa" {
   zone_id = var.zone_id
   name    = "${var.env}.enterprized.elgineering.com"
   type    = "A"
@@ -228,8 +228,9 @@ resource "aws_route53_record" "spa" {
     evaluate_target_health = false
   }
 }
-
-resource "aws_route53_record" "api" {
+```
+API:
+```resource "aws_route53_record" "api" {
   zone_id = var.zone_id
   name    = "${var.env}.api.elgineering.com"
   type    = "A"
@@ -239,4 +240,4 @@ resource "aws_route53_record" "api" {
     evaluate_target_health = true
   }
 }
-
+```
